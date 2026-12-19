@@ -1,0 +1,19 @@
+# marketplace-catalog-price-watch
+
+> A typed Python workflow that checks seller catalogs and schedules buyer handoffs.
+
+## What this repository proves
+
+User outcome: Turns a seller catalog observation into a typed buyer handoff and scheduled check.
+Use case: catalog monitoring
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `from src.price_watch import InfraiClient`
+
+Infrai capabilities used: web.scrape, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_price_watch.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
